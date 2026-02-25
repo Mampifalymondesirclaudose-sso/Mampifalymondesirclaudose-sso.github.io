@@ -1,0 +1,157 @@
+Body {
+  Font-family : Arial, sans-serif ;
+  Margin : 0 ;
+  Background : #0f172a ;
+  Color : white ;
+}
+  
+Header {
+  Padding-top : 160px ; /* espace pour la navbar */
+  padding-bottom: 100px;
+  Text-align : center ;
+  background: linear-gradient(135deg,#020617,#0f172a,#020617);
+}
+
+header image  {
+  display: block;
+  margin: 0 auto 20px;
+}
+
+Section { 
+  Max-width : 900px ;
+  Margin : auto ;
+  Padding : 40px ;
+}
+
+H1 {
+  Font-size : 3rem ;
+}
+
+Section :hover {
+  Transform : translateY(-5px) ;
+  Transition : 0.3s ;
+}
+
+
+Nav {
+  Position : fixed ;
+  Top : 0 ;
+  Width : 100% ;
+  Background : #1e293b ;
+  Padding : 15px 0 ;
+  Box-shadow : 0 2px 5px rgba(0,0,0,0.2) ;
+}
+
+Nav ul {
+  Display : flex ;
+  Justify-content : center ;
+  List-style : none ;
+  Margin : 0 ;
+  Padding : 0 ;
+}
+
+Nav ul li {
+  Margin : 0 20px ;
+}
+
+Nav ul li a {
+  Color : white ;
+  Text-decoration : none ;
+  Font-weight : bold ;
+  Transition : color 0.3s ;
+}
+
+Nav ul li a :hover {
+  Color : #38bdf8 ; /* bleu flashy moderne */
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #38bdf8;
+  margin-bottom: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-pic:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(56,189,248,0.6);
+}
+.profile-pic {
+  margin-top: 20px;
+}
+
+.btn-github {
+  Display : inline-block ;
+  Margin-top : 30px ;
+  Padding : 12px 30px ;
+  Border-radius : 30px ;
+  Background : #38bdf8 ;
+  Color : #020617 ;
+  Text-decoration : none ;
+  Font-weight : bold ;
+  Transition : transform 0.3s, box-shadow 0.3s ;
+}
+
+.btn-github :hover {
+  Transform : translateY(-3px) ;
+  Box-shadow : 0 10px 25px rgba(56,189,248,0.6) ;
+  }
+
+Header * {
+  Animation : fadeUp 0.8s ease forwards ;
+}
+
+@keyframes fadeUp {
+  From {
+    Opacity : 0 ;
+    Transform : translateY(20px) ;
+  }
+  To {
+    Opacity : 1 ;
+    Transform : translateY(0) ;
+  }
+}
+
+Footer {
+  Background : #020617 ;
+  Color : #94a3b8 ;
+  Text-align : center ;
+  Padding : 30px 15px ;
+  Margin-top : 80px ;
+  Font-size : 0.9rem ;
+}
+
+Footer p {
+  Margin : 5px 0 ;
+}
+
+.contact-box {
+  Margin-top : 20px ;
+  Display : flex ;
+  Flex-direction : column ;
+  Gap : 15px ;
+}
+
+.contact-item {
+  Display : flex ;
+  Align-items : center ;
+  Gap : 12px ;
+  Color : #ffffff ;
+  Font-size : 16px ;
+}
+
+.contact-item i {
+  Font-size : 20px ;
+  Color : #00bcd4 ;
+}
+
+.contact-item a {
+  Color : white ;
+  Text-decoration : none ;
+}
+.contact-item a :hover {
+  Text-decoration : underline ;
+}
